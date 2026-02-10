@@ -1,0 +1,2 @@
+# LeonorePOS
+Simple POS Apps
